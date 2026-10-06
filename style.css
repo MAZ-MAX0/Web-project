@@ -1,0 +1,356 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0B0D10;
+    color: #F5F7FA;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    width: 100%;
+    padding: 24px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+
+    background: #0B0D10;
+    border-bottom: 1px solid #252B34;
+
+    z-index: 1000;
+}
+
+nav > a {
+    color: #F5F7FA;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+nav div {
+    display: flex;
+    gap: 30px;
+}
+
+nav div a {
+    color: #9AA4B2;
+    text-decoration: none;
+    font-size: 0.9rem;
+
+    transition: 0.2s;
+}
+
+nav div a:hover {
+    color: #5B8CFF;
+}
+
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section {
+    padding: 100px 8%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+#home {
+    min-height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#home p:first-child {
+    color: #5B8CFF;
+
+    font-weight: bold;
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+#home h1 {
+    font-size: clamp(3rem, 8vw, 7rem);
+
+    line-height: 0.95;
+
+    max-width: 900px;
+
+    margin-bottom: 30px;
+}
+
+#home p:nth-of-type(2) {
+    color: #9AA4B2;
+
+    font-size: 1.1rem;
+
+    max-width: 550px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+#home > a,
+#contact > a {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background: #5B8CFF;
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 6px;
+
+    transition: 0.2s;
+}
+
+#home > a:hover,
+#contact > a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+#work {
+    border-top: 1px solid #252B34;
+}
+
+article {
+    background: #12161C;
+
+    border: 1px solid #252B34;
+    border-radius: 12px;
+
+    padding: 30px;
+
+    max-width: 800px;
+}
+
+article h3 {
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+}
+
+article p {
+    color: #9AA4B2;
+
+    margin-bottom: 15px;
+}
+
+article a {
+    display: inline-block;
+
+    margin-right: 15px;
+
+    color: #5B8CFF;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+#about {
+    border-top: 1px solid #252B34;
+}
+
+#about p {
+    color: #9AA4B2;
+
+    max-width: 650px;
+
+    font-size: 1.1rem;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills {
+    border-top: 1px solid #252B34;
+}
+
+ul {
+    list-style: none;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+li {
+    background: #12161C;
+
+    border: 1px solid #252B34;
+
+    padding: 10px 18px;
+
+    border-radius: 6px;
+
+    color: #9AA4B2;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact {
+    border-top: 1px solid #252B34;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact > p {
+    color: #9AA4B2;
+
+    margin-bottom: 25px;
+}
+
+#contact .availability {
+    font-size: 0.95rem;
+
+    margin-top: -5px;
+
+    margin-bottom: 25px;
+}
+
+.qr-text {
+    margin-top: 35px;
+    margin-bottom: 12px !important;
+
+    font-size: 0.9rem;
+}
+
+.qr-code {
+    width: 180px;
+    height: 180px;
+
+    object-fit: contain;
+
+    background: white;
+
+    padding: 10px;
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 30px 8%;
+
+    border-top: 1px solid #252B34;
+
+    text-align: center;
+
+    color: #9AA4B2;
+
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    nav > a {
+        font-size: 1rem;
+    }
+
+    nav div {
+        gap: 15px;
+    }
+
+    nav div a {
+        font-size: 0.75rem;
+    }
+
+    section {
+        padding: 80px 5%;
+    }
+
+    #home h1 {
+        font-size: 3.5rem;
+    }
+
+    article {
+        padding: 22px;
+    }
+
+    .qr-code {
+        width: 160px;
+        height: 160px;
+    }
+}
