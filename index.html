@@ -4,20 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b3d">
+    <meta name="description" content="Mohammed Abdul Zoraiz — Student web developer building clean, responsive websites.">
 
-    <title>Web Projects | MAZ</title>
+    <title>MAZ.DEV | Web Developer</title>
+
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
-    
 </head>
 
 <body>
 
     <!-- NAVBAR -->
-    <nav>
-        <a href="#home">Mohammed Abdul Zoraiz</a>
+    <nav class="navbar">
+        <a href="#home" class="brand">Mohammed Abdul Zoraiz<span>.</span></a>
 
-        <div>
+        <div class="nav-links">
             <a href="#work">WORK</a>
             <a href="#about">ABOUT</a>
             <a href="#contact">CONTACT</a>
@@ -26,90 +28,120 @@
 
 
     <!-- HERO -->
-    <section id="home">
+    <section id="home" class="hero">
 
-        <p>WEB DEVELOPER</p>
+        <p class="eyebrow">WEB DEVELOPER</p>
 
-        <h1>I BUILD FOR THE WEB.</h1>
+        <h1>I BUILD FOR<br>THE <span>WEB.</span></h1>
 
-        <p>
+        <p class="hero-description">
             Student web developer building clean,
             responsive websites.
         </p>
 
-        <a href="#work">VIEW MY WORK</a>
+        <a href="#work" class="primary-button">
+            VIEW MY WORK <span>↗</span>
+        </a>
+
+        <div class="hero-bottom">
+            <span>BASED IN INDIA</span>
+            <span>HTML · CSS · JAVASCRIPT</span>
+        </div>
 
     </section>
 
 
     <!-- PROJECTS -->
-    <section id="work">
+    <section id="work" class="section work-section">
 
-        <h2>SELECTED WORK</h2>
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I'VE BUILT</p>
+            <h2>SELECTED <span>WORK.</span></h2>
+        </div>
 
-        <article>
+        <div class="projects-grid">
 
-            <h3>Deccan Bytes</h3>
+            <!-- PROJECT 1 -->
+            <article class="project-card">
 
-            <p>
-                A responsive website built for a
-                cloud kitchen.
-            </p>
+                <div class="project-number">01 / PROJECT</div>
 
-            <p>
-                HTML · CSS · JavaScript
-            </p>
+                <h3>Deccan Bytes</h3>
 
-            <a href="https://github.com/MAZ-MAX0/DECCAN-BYTES"
-               target="_blank">
-                GITHUB
-            </a>
+                <p class="project-description">
+                    A responsive website built for a cloud kitchen.
+                </p>
 
-        </article>
+                <p class="tech-stack">
+                    HTML <span>·</span> CSS <span>·</span> JavaScript
+                </p>
+
+                <div class="project-links">
+                    <a href="https://github.com/MAZ-MAX0/DECCAN-BYTES"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GITHUB <span>↗</span>
+                    </a>
+                </div>
+
+            </article>
 
 
-        <article>
+            <!-- PROJECT 2 -->
+            <article class="project-card">
 
-            <h3>Brew & Bloom</h3>
+                <div class="project-number">02 / PROJECT</div>
 
-            <p>
-                An imaginary website built for a coffee shop.
-            </p>
+                <h3>Brew & Bloom</h3>
 
-            <p>
-                HTML · CSS · JavaScript
-            </p>
+                <p class="project-description">
+                    An imaginary website built for a coffee shop.
+                </p>
 
-            <a href="https://brew-and-bloom-2026.netlify.app"
-               target="_blank">
-                GITHUB
-            </a>
+                <p class="tech-stack">
+                    HTML <span>·</span> CSS <span>·</span> JavaScript
+                </p>
 
-        </article>
+                <div class="project-links">
+                    <a href="https://brew-and-bloom-2026.netlify.app"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LIVE DEMO <span>↗</span>
+                    </a>
+                </div>
+
+            </article>
+
+        </div>
 
     </section>
 
 
     <!-- ABOUT -->
-    <section id="about">
+    <section id="about" class="section about-section">
 
-        <h2>ABOUT</h2>
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
 
-        <p>
+        <h2>CURIOUS BY<br>NATURE. <span>BUILDER</span><br>BY CHOICE.</h2>
+
+        <p class="about-description">
             I'm a student and aspiring web developer
             who enjoys turning ideas into functional,
-            responsive websites.
+            responsive websites. I love learning new
+            technologies and creating things for the web.
         </p>
 
     </section>
 
 
     <!-- SKILLS -->
-    <section id="skills">
+    <section id="skills" class="section skills-section">
 
-        <h2>SKILLS</h2>
+        <p class="eyebrow">MY TOOLKIT</p>
 
-        <ul>
+        <h2>TECH <span>STACK.</span></h2>
+
+        <ul class="skills-list">
             <li>HTML</li>
             <li>CSS</li>
             <li>JavaScript</li>
@@ -121,19 +153,21 @@
 
 
     <!-- CONTACT -->
-    <section id="contact">
+    <section id="contact" class="section contact-section">
 
-        <h2>HAVE A PROJECT?</h2>
+        <p class="eyebrow">GOT AN IDEA?</p>
 
-        <p>Let's build something.</p>
+        <h2>LET'S BUILD<br><span>SOMETHING.</span></h2>
 
         <p class="availability">
             Availability: Mon–Fri after 3:30 PM · Weekends
         </p>
 
-        <a href="https://wa.me/919000400979?text=Hi%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20website."
-           target="_blank">
-            CONTACT ME
+        <a class="primary-button"
+           href="https://wa.me/919000400979?text=Hi%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20website."
+           target="_blank"
+           rel="noopener noreferrer">
+            CONTACT ME <span>↗</span>
         </a>
 
         <p class="qr-text">
@@ -150,14 +184,15 @@
 
 
     <!-- FOOTER -->
-    <footer>
+    <footer class="footer">
 
-        <p>MAZ.DEV</p>
+        <p class="footer-brand">MAZ<span>.</span>DEV</p>
 
         <p>Built with HTML · CSS · JavaScript</p>
+
+        <a href="#home">BACK TO TOP ↑</a>
 
     </footer>
 
 </body>
 </html>
-```
