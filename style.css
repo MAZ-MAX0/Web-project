@@ -1,6 +1,6 @@
 
 /* =========================
-   GLOBAL
+   MAZ.DEV — GLOBAL
 ========================= */
 
 :root {
@@ -25,6 +25,7 @@ body {
     color: var(--text);
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 a {
@@ -41,6 +42,11 @@ section {
     color: var(--background);
 }
 
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
 
 /* =========================
    NAVBAR
@@ -48,16 +54,16 @@ section {
 
 .navbar {
     width: 100%;
-    padding: 24px 9%;
+    padding: 23px 9%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid var(--border);
-    background: rgba(11, 18, 41, 0.92);
+    background: rgba(11, 18, 41, 0.94);
     position: sticky;
     top: 0;
     z-index: 100;
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(14px);
 }
 
 .brand {
@@ -73,6 +79,7 @@ section {
 
 .nav-links {
     display: flex;
+    align-items: center;
     gap: 35px;
 }
 
@@ -80,7 +87,7 @@ section {
     font-size: 11px;
     letter-spacing: 1.5px;
     color: var(--muted);
-    transition: color 0.3s;
+    transition: color 0.25s ease;
 }
 
 .nav-links a:hover {
@@ -94,7 +101,7 @@ section {
 
 .hero {
     min-height: 680px;
-    padding: 130px 9% 50px;
+    padding: 130px 9% 65px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -142,7 +149,7 @@ section {
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 1px;
-    transition: 0.3s;
+    transition: background 0.25s ease, transform 0.25s ease;
 }
 
 .primary-button span {
@@ -152,6 +159,11 @@ section {
 .primary-button:hover {
     background: #bae6fd;
     transform: translateY(-3px);
+}
+
+.primary-button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
 }
 
 .hero-bottom {
@@ -198,17 +210,37 @@ section {
     background: var(--surface);
     border: 1px solid var(--border);
     padding: 38px;
-    min-height: 290px;
+    min-height: 310px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.35s ease;
 }
 
 .project-card:hover {
     background: var(--surface-hover);
-    border-color: var(--accent);
+    border-color: rgba(125, 211, 252, 0.55);
     transform: translateY(-5px);
+}
+
+.project-card:hover::before {
+    width: 100%;
 }
 
 .project-number {
@@ -227,13 +259,16 @@ section {
 .project-description {
     color: var(--muted);
     font-size: 14px;
+    line-height: 1.8;
     margin-bottom: 22px;
+    max-width: 430px;
 }
 
 .tech-stack {
     font-size: 11px;
     color: var(--muted);
     letter-spacing: 1px;
+    line-height: 1.8;
 }
 
 .tech-stack span {
@@ -250,7 +285,7 @@ section {
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    transition: 0.3s;
+    transition: color 0.25s ease;
 }
 
 .project-links a span {
@@ -260,6 +295,13 @@ section {
 
 .project-links a:hover {
     color: white;
+}
+
+.coming-soon {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
 }
 
 
@@ -282,6 +324,7 @@ section {
     color: var(--muted);
     max-width: 550px;
     font-size: 15px;
+    line-height: 1.9;
 }
 
 
@@ -302,7 +345,10 @@ section {
     color: var(--muted);
     font-size: 12px;
     letter-spacing: 1px;
-    transition: 0.3s;
+    transition:
+        color 0.25s ease,
+        border-color 0.25s ease,
+        background 0.25s ease;
 }
 
 .skills-list li:hover {
@@ -341,12 +387,18 @@ section {
 }
 
 .qr-code {
+    display: block;
     width: 125px;
     height: 125px;
     object-fit: contain;
     background: white;
     padding: 7px;
     border-radius: 5px;
+    transition: transform 0.25s ease;
+}
+
+.qr-code:hover {
+    transform: scale(1.04);
 }
 
 
@@ -361,6 +413,7 @@ section {
     align-items: center;
     gap: 20px;
     flex-wrap: wrap;
+    border-top: 1px solid var(--border);
 }
 
 .footer-brand {
@@ -378,11 +431,16 @@ section {
     color: var(--accent);
     font-size: 10px;
     letter-spacing: 1px;
+    transition: color 0.25s ease;
+}
+
+.footer a:hover {
+    color: white;
 }
 
 
 /* =========================
-   RESPONSIVE
+   TABLET
 ========================= */
 
 @media (max-width: 768px) {
@@ -445,6 +503,10 @@ section {
 }
 
 
+/* =========================
+   MOBILE
+========================= */
+
 @media (max-width: 420px) {
 
     .navbar {
@@ -458,6 +520,10 @@ section {
         justify-content: space-between;
     }
 
+    .hero {
+        min-height: 560px;
+    }
+
     .hero h1 {
         font-size: 54px;
     }
@@ -467,6 +533,10 @@ section {
         gap: 5px;
     }
 
+    .project-card {
+        padding: 25px;
+    }
+
     .project-card h3 {
         font-size: 24px;
     }
@@ -474,5 +544,22 @@ section {
     .footer {
         flex-direction: column;
         align-items: flex-start;
+    }
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }
